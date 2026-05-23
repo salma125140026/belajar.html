@@ -1,0 +1,136 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    color: black;
+}
+
+/* NAVBAR */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff9ecb;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+
+.nav-kiri{
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+.nav-kanan{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-kanan li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-kanan li a:hover{
+    color: #3c7a4a;
+}
+
+/* HOME */
+.home{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 40px;
+    background-color: #ffd6e8;
+    flex-wrap: wrap;
+}
+
+.home-kiri{
+    max-width: 500px;
+}
+
+.home-kiri h1{
+    font-size: 40px;
+    color: black;
+}
+
+.home-kiri p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #8fd19e;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #6cbf81;
+}
+
+/* FOTO */
+.home-kanan .foto{
+    width: 300px;
+    border-radius: 20px;
+    border: 5px solid #8fd19e;
+}
+
+/* ABOUT */
+.about{
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #c7f0d8;
+}
+
+.about h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p{
+    font-size: 18px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* SOSMED */
+.sosmed{
+    margin-top: 30px;
+}
+
+.sosmed a{
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #ff9ecb;
+    color: black;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sosmed a:hover{
+    background-color: #ff78b5;
+}
+
+/* FOOTER */
+footer{
+    background-color: #8fd19e;
+    text-align: center;
+    padding: 15px;
+    color: black;
+    font-weight: bold;
+}
